@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="process-discovery">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f766e"/><stop offset="1" stop-color="#0b1220"/></linearGradient>
+<linearGradient id="tl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14b8a6"/><stop offset="1" stop-color="#0d9488"/></linearGradient>
+<linearGradient id="am" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbbf24"/><stop offset="1" stop-color="#f59e0b"/></linearGradient>
+<linearGradient id="pk" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f472b6"/><stop offset="1" stop-color="#db2777"/></linearGradient></defs>
+<rect width="800" height="600" fill="url(#bg)"/>
+<circle cx="90" cy="80" r="150" fill="#fff" opacity=".05"/><circle cx="720" cy="540" r="190" fill="#fff" opacity=".06"/>
+
+<g transform="translate(250 230)"><circle r="105" fill="url(#am)"/><circle r="105" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="6"/>
+<path d="M-32 -20 L0 25 L32 -20" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="-45" y="95" width="90" height="26" rx="10" fill="#e2e8f0"/><rect x="-35" y="125" width="70" height="22" rx="10" fill="#cbd5e1"/>
+<g stroke="#fde68a" stroke-width="10" stroke-linecap="round"><path d="M0 -150V-175M-110 -105L-130 -125M110 -105L130 -125M-150 0H-178M150 0H178"/></g></g>
+<g transform="translate(560 270)"><circle r="120" fill="#fff" fill-opacity=".95"/><circle r="85" fill="#14b8a6"/><circle r="52" fill="#fff"/><circle r="22" fill="#ec4899"/>
+<path d="M0 0L120 -110" stroke="#f59e0b" stroke-width="10" stroke-linecap="round"/><path d="M92 -118h38v38" fill="none" stroke="#f59e0b" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g><rect x="140" y="430" width="150" height="100" rx="16" fill="#fbbf24" transform="rotate(-6 215 480)"/><rect x="330" y="450" width="150" height="100" rx="16" fill="#f472b6" transform="rotate(4 405 500)"/><rect x="520" y="430" width="150" height="100" rx="16" fill="#5eead4" transform="rotate(-3 595 480)"/>
+<g stroke="#0b1220" stroke-opacity=".45" stroke-width="8" stroke-linecap="round"><path d="M165 462h100M165 490h70M355 482h100M355 510h60M545 462h100M545 490h80"/></g></g>
+</svg>

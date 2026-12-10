@@ -1,26 +1,12 @@
-// import type { NextConfig } from "next";
+import type { NextConfig } from "next"
 
-// const nextConfig: NextConfig = {
-//   /* config options here */
-// };
-
-// export default nextConfig;
-
-import type { NextConfig } from "next";
-
-const isProd = process.env.NODE_ENV === "production";
+const isProd = process.env.NODE_ENV === "production"
 
 const nextConfig: NextConfig = {
-  eslint: {
-    ignoreDuringBuilds: isProd, // Skip ESLint in production builds
-  },
+  // The `eslint` option was removed in Next.js 16 (`next build` no longer runs lint).
   typescript: {
     ignoreBuildErrors: isProd, // Skip TypeScript errors in production builds
   },
-  // images: {
-  //   domains: ['blr1.digitaloceanspaces.com'],
-  // },
+}
 
-};
-
-export default nextConfig;
+export default nextConfig

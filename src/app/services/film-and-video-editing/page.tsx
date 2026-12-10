@@ -1,23 +1,16 @@
-import { SiteHeader } from "@/components/mayan/site-header"
-import { ServiceTemplate } from "@/components/mayan/service-template"
+import type { Metadata } from "next"
+import { ServiceTemplate } from "@/components/site/service-template"
+import { services } from "@/lib/site"
+
+const service = services.find((s) => s.href === "/services/film-and-video-editing")!
+
+export const metadata: Metadata = { title: service.title, description: service.description }
 
 export default function FilmAndVideoEditing() {
-  return (
-    <main>
-      <SiteHeader />
-      <ServiceTemplate
-        title="Film & Video Editing"
-        description="Cinematic storytelling with sharp pacing, color, and sound. We deliver hero cuts and platform‑specific versions optimized for watch‑through."
-        bullets={[
-          "Edit, pacing, and structure",
-          "Color correction & grading",
-          "Sound design & mixing",
-          "Subtitles & accessibility",
-          "Motion graphics & logo stings",
-          "Aspect ratio & cut‑down exports",
-        ]}
-        imageSrc="/video-editing-timeline-color-grading-studio-screen.png"
-      />
-    </main>
-  )
+  return <ServiceTemplate
+      title={service.title}
+      description={service.description}
+      bullets={service.bullets}
+      image={service.image}
+    />
 }
